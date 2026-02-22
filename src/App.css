@@ -32,6 +32,7 @@ header > h1 {
 
 article.journal-entry {
     display: flex;
+    margin: 20px 0;
 }
 
 article.journal-entry .marker {
